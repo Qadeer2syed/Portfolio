@@ -22,7 +22,7 @@ export default function Hero() {
   const iconLinks = [
     { icon: FiMail,     url: "mailto:qadeer2syed@gmail.com", label: "Email" },
     { icon: FiGithub,   url: "https://github.com/Qadeer2syed",           label: "GitHub" },
-    { icon: FiLinkedin, url: "https://www.linkedin.com/in/qadeerullahsyed/",         label: "LinkedIn" },
+    { icon: FiLinkedin, url: "https://www.linkedin.com/in/qadeerullah-syed-469231386/",         label: "LinkedIn" },
   ];
 
   const scrollToAbout = () => {
